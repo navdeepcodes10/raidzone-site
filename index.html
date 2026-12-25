@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>RaidZone — National Kabaddi Tournament Discovery</title>
+  <meta name="description" content="Find National-style Kabaddi tournaments across India. View posters, weight categories, prizes, entry deadlines, directions, and call organizers directly." />
+  <style>
+    :root {
+      --chalk: #F3F5F6;
+      --ink: #10222B;
+      --slate: #52646E;
+      --teal: #0B6E76;
+      --soft-teal: #DDF0F2;
+      --gold-bg: #FFF8E1;
+      --gold-text: #8A5A00;
+      --line: #D5DCE0;
+      --white: #FFFFFF;
+    }
+    * { box-sizing: border-box; }
+    body {
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background:
+        radial-gradient(circle at 88% 8%, rgba(11, 110, 118, 0.14), transparent 44%),
+        radial-gradient(circle at 12% 48%, rgba(23, 165, 137, 0.09), transparent 40%),
+        var(--chalk);
+      color: var(--ink);
+      margin: 0;
+      padding: 24px 16px 48px;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 720px; margin: 0 auto; }
+    .hero {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 22px;
+      padding: 28px 24px;
+      box-shadow: 0 8px 28px rgba(16, 34, 43, 0.05);
+    }
+    .badge {
+      display: inline-block;
+      background: var(--soft-teal);
+      color: var(--teal);
+      font-size: 12px;
+      font-weight: 700;
+      letter-spacing: 0.03em;
+      padding: 5px 12px;
+      border-radius: 999px;
+      margin-bottom: 14px;
+    }
+    h1 {
+      font-size: 32px;
+      line-height: 1.15;
+      margin: 0 0 10px;
+      letter-spacing: -0.02em;
+    }
+    .hi {
+      font-size: 17px;
+      font-weight: 600;
+      color: var(--teal);
+      margin: 0 0 12px;
+    }
+    .lead {
+      color: var(--slate);
+      font-size: 16px;
+      margin: 0;
+    }
+    .cta-row {
+      margin-top: 22px;
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+    }
+    .pill-status {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 12px 18px;
+      border-radius: 999px;
+      background: var(--teal);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 14px;
+      text-decoration: none;
+    }
+    .note {
+      margin-top: 10px;
+      font-size: 13px;
+      color: var(--slate);
+    }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 12px;
+      margin-top: 18px;
+    }
+    .card {
+      background: var(--white);
+      border: 1px solid var(--line);
+      border-radius: 16px;
+      padding: 16px;
+    }
+    .card h2 {
+      font-size: 15px;
+      margin: 0 0 6px;
+      color: var(--ink);
+    }
+    .card p {
+      font-size: 13.5px;
+      color: var(--slate);
+      margin: 0;
+    }
+    .links {
+      margin-top: 24px;
+      padding-top: 18px;
+      border-top: 1px solid var(--line);
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      align-items: center;
+      justify-content: space-between;
+    }
+    .link-group { display: flex; flex-wrap: wrap; gap: 10px; }
+    a.btn {
+      display: inline-block;
+      padding: 10px 16px;
+      border-radius: 999px;
+      text-decoration: none;
+      font-weight: 600;
+      font-size: 13.5px;
+      background: var(--white);
+      color: var(--ink);
+      border: 1px solid var(--line);
+    }
+    a.btn:hover { border-color: var(--teal); color: var(--teal); }
+    .foot {
+      font-size: 12.5px;
+      color: var(--slate);
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="hero">
+      <div class="badge">ANDROID · EARLY ACCESS</div>
+      <h1>RaidZone</h1>
+      <p class="hi">कबड्डी टूर्नामेंट ढूँढना, अब बेहद आसान।</p>
+      <p class="lead">
+        Discover National-style Kabaddi tournaments across India. Browse clean posters, event-wise weight categories, prizes, entry deadlines, directions, and call organizers directly — no sign-up needed for viewers.
+      </p>
+
+      <div class="cta-row">
+        <span class="pill-status">Coming Soon on Google Play</span>
+        <a class="btn" href="./privacy.html">Privacy Policy</a>
+        <a class="btn" href="./delete-account.html">Account Deletion</a>
+      </div>
+      <p class="note">Organizers can submit tournament posters right inside the app once access opens publicly.</p>
+    </main>
+
+    <section class="grid" aria-label="Key features">
+      <div class="card">
+        <h2>Prizes &amp; Entry Fees</h2>
+        <p>See every weight category, 1st prize, entry fee, and registration deadline right on the card.</p>
+      </div>
+      <div class="card">
+        <h2>Direct Call &amp; Maps</h2>
+        <p>One tap to call, message on WhatsApp, or open Google Maps directions to the ground.</p>
+      </div>
+      <div class="card">
+        <h2>English &amp; हिंदी</h2>
+        <p>Switch languages anytime — including rules translated into clean Hindi.</p>
+      </div>
+      <div class="card">
+        <h2>Built for Real Players</h2>
+        <p>No login required to browse, save tournaments offline, and share posters straight to WhatsApp.</p>
+      </div>
+    </section>
+
+    <footer class="links">
+      <span class="foot">© 2026 RaidZone · India</span>
+      <div class="link-group">
+        <a class="btn" href="./privacy.html">Privacy Policy</a>
+        <a class="btn" href="./delete-account.html">Account Deletion</a>
+      </div>
+    </footer>
+  </div>
+</body>
+</html>
