@@ -4,33 +4,131 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — RaidZone</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #F3F5F6; color: #10222B; margin: 0; padding: 24px; line-height: 1.6; }
-    .wrap { max-width: 720px; margin: 0 auto; }
-    h1, h2 { color: #10222B; }
-    p, li { color: #52646E; }
-    a { color: #0B6E76; }
-  </style>
+  <meta name="description" content="How RaidZone handles viewer privacy, organizer contact details, uploaded posters, and account deletion." />
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800;900&family=Noto+Sans+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <h1>RaidZone Privacy Policy</h1>
-    <p>Last updated: December 25, 2026</p>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./">
+        <img class="brand-logo" src="./logo.png" alt="RaidZone logo" width="36" height="36" />
+        <span class="brand-wordmark">Raid<span>Zone</span></span>
+      </a>
+      <nav class="nav-right" aria-label="Primary">
+        <a class="nav-link active" href="./privacy.html">Privacy</a>
+        <a class="nav-link" href="./delete-account.html">Account Deletion</a>
+      </nav>
+    </div>
+  </header>
 
-    <h2>1. Viewers (No Account Required)</h2>
-    <p>You can browse approved Kabaddi tournaments without creating an account. Saved bookmarks are stored locally on your device only and are removed if you clear app data or uninstall RaidZone.</p>
+  <main>
+    <div class="doc-container">
+      <div class="doc-hero">
+        <a class="back-link" href="./">← Back to RaidZone</a>
+        <h1>Privacy Policy</h1>
+        <div class="doc-meta">Last updated: December 25, 2026 · Package: <code>com.raidzone.app</code></div>
 
-    <h2>2. Organizers</h2>
-    <p>To submit a tournament poster, organizers sign in with Google Sign-In and provide an Organizer Name and Mobile/WhatsApp Number. Your Organizer Name and Mobile Number are displayed publicly on your <strong>approved</strong> tournament listings so players and teams can contact you directly.</p>
+        <div class="summary-strip" aria-label="Privacy quick summary">
+          <div class="summary-box">
+            <div class="label">Viewers</div>
+            <div class="val">No account required</div>
+          </div>
+          <div class="summary-box">
+            <div class="label">Bookmarks &amp; Prefs</div>
+            <div class="val">Stored on device only</div>
+          </div>
+          <div class="summary-box">
+            <div class="label">Ads &amp; Trackers</div>
+            <div class="val">Zero ads, zero tracking</div>
+          </div>
+        </div>
+      </div>
 
-    <h2>3. Uploaded Posters</h2>
-    <p>Pending posters are stored privately for moderation review. When approved, posters are stripped of EXIF/location metadata and served via CDN.</p>
+      <article class="doc-paper">
+        <section class="doc-section">
+          <h2><span class="doc-num">01</span> Viewers (No Account Required)</h2>
+          <p>You can browse approved Kabaddi tournaments, check prizes, view rules, open directions, and call organizers without creating an account.</p>
+          <p>Your saved bookmarks, preferred state, theme, and language choice are stored locally on your device only. Clearing app data or uninstalling RaidZone removes them permanently.</p>
+        </section>
 
-    <h2>4. Account Deletion &amp; Fraud Prevention</h2>
-    <p>You can delete your account anytime inside the app (<strong>Account → Settings gear icon → Delete account</strong>) or via our <a href="./delete-account.html">Account Deletion page</a>. Deleting your account removes your personal profile, pending posters, and published listings. To prevent ban evasion and spam, we retain an irreversible cryptographic hash of suspended/blocked account identifiers and phone numbers.</p>
+        <section class="doc-section">
+          <h2><span class="doc-num">02</span> Organizers Who Submit Posters</h2>
+          <p>To submit a tournament poster, organizers sign in once with Google Sign-In and provide an <strong>Organizer Name</strong> and <strong>Mobile/WhatsApp Number</strong>.</p>
+          <ul>
+            <li>Your Organizer Name and Mobile Number are displayed publicly on your <strong>approved</strong> tournament listings so players and teams can contact you directly.</li>
+            <li>Your Google email address is used strictly for authentication and account management — never displayed publicly.</li>
+            <li>If you opt in to notifications, an app notification token may be used to update you when your submission is approved or rejected.</li>
+          </ul>
+        </section>
 
-    <h2>5. Contact</h2>
-    <p>For privacy or takedown requests, contact the RaidZone team at <a href="mailto:raidzonekabaddi@gmail.com">raidzonekabaddi@gmail.com</a>.</p>
-  </div>
+        <section class="doc-section">
+          <h2><span class="doc-num">03</span> Uploaded Posters &amp; Media</h2>
+          <p>Newly uploaded posters are held privately in moderation storage until reviewed. Once approved, posters are processed to strip EXIF and location metadata and served via CDN so players see crisp images without private camera data.</p>
+        </section>
+
+        <section class="doc-section">
+          <h2><span class="doc-num">04</span> What We Do Not Access</h2>
+          <p>RaidZone does <strong>not</strong> collect or access your GPS location, contacts list, SMS messages, call logs, or sell personal data to advertisers or third parties.</p>
+        </section>
+
+        <section class="doc-section">
+          <h2><span class="doc-num">05</span> Account Deletion &amp; Fraud Prevention</h2>
+          <p>Organizers can delete their account immediately inside the app via <strong>Account → Settings (gear icon at top-right) → Delete account</strong>, or follow the instructions on our <a href="./delete-account.html">Account Deletion page</a>.</p>
+          <p>Deleting your account removes your profile, pending posters, and published listings. If an account was suspended for policy abuse or scams, we retain an irreversible cryptographic hash (HMAC-SHA256) of the banned identifier and phone number solely to prevent ban evasion and protect players.</p>
+        </section>
+
+        <section class="doc-section">
+          <h2><span class="doc-num">06</span> Security &amp; Contact</h2>
+          <p>All network communication between RaidZone and our backend uses encrypted HTTPS connections. For privacy questions, wrong listings, or takedown requests, email our team directly:</p>
+          <div class="email-box">
+            <span class="email-val">raidzonekabaddi@gmail.com</span>
+            <button type="button" class="btn btn-ink btn-sm" id="copyEmailBtn" data-email="raidzonekabaddi@gmail.com">Copy email</button>
+          </div>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./logo.png" alt="RaidZone" width="28" height="28" />
+        <span>RaidZone</span>
+      </div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./delete-account.html">Account Deletion</a>
+        <a href="mailto:raidzonekabaddi@gmail.com">raidzonekabaddi@gmail.com</a>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 RaidZone · India</span>
+        <span>Made for National-style Kabaddi.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("copyEmailBtn");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        const email = btn.getAttribute("data-email");
+        const done = function () {
+          btn.textContent = "Copied!";
+          setTimeout(function () { btn.textContent = "Copy email"; }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(done).catch(done);
+        } else {
+          done();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>

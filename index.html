@@ -5,185 +5,397 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>RaidZone — National Kabaddi Tournament Discovery</title>
   <meta name="description" content="Find National-style Kabaddi tournaments across India. View posters, weight categories, prizes, entry deadlines, directions, and call organizers directly." />
-  <style>
-    :root {
-      --chalk: #F3F5F6;
-      --ink: #10222B;
-      --slate: #52646E;
-      --teal: #0B6E76;
-      --soft-teal: #DDF0F2;
-      --gold-bg: #FFF8E1;
-      --gold-text: #8A5A00;
-      --line: #D5DCE0;
-      --white: #FFFFFF;
-    }
-    * { box-sizing: border-box; }
-    body {
-      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
-      background:
-        radial-gradient(circle at 88% 8%, rgba(11, 110, 118, 0.14), transparent 44%),
-        radial-gradient(circle at 12% 48%, rgba(23, 165, 137, 0.09), transparent 40%),
-        var(--chalk);
-      color: var(--ink);
-      margin: 0;
-      padding: 24px 16px 48px;
-      line-height: 1.55;
-    }
-    .wrap { max-width: 720px; margin: 0 auto; }
-    .hero {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: 22px;
-      padding: 28px 24px;
-      box-shadow: 0 8px 28px rgba(16, 34, 43, 0.05);
-    }
-    .badge {
-      display: inline-block;
-      background: var(--soft-teal);
-      color: var(--teal);
-      font-size: 12px;
-      font-weight: 700;
-      letter-spacing: 0.03em;
-      padding: 5px 12px;
-      border-radius: 999px;
-      margin-bottom: 14px;
-    }
-    h1 {
-      font-size: 32px;
-      line-height: 1.15;
-      margin: 0 0 10px;
-      letter-spacing: -0.02em;
-    }
-    .hi {
-      font-size: 17px;
-      font-weight: 600;
-      color: var(--teal);
-      margin: 0 0 12px;
-    }
-    .lead {
-      color: var(--slate);
-      font-size: 16px;
-      margin: 0;
-    }
-    .cta-row {
-      margin-top: 22px;
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-    }
-    .pill-status {
-      display: inline-flex;
-      align-items: center;
-      gap: 8px;
-      padding: 12px 18px;
-      border-radius: 999px;
-      background: var(--teal);
-      color: var(--white);
-      font-weight: 700;
-      font-size: 14px;
-      text-decoration: none;
-    }
-    .note {
-      margin-top: 10px;
-      font-size: 13px;
-      color: var(--slate);
-    }
-    .grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
-      gap: 12px;
-      margin-top: 18px;
-    }
-    .card {
-      background: var(--white);
-      border: 1px solid var(--line);
-      border-radius: 16px;
-      padding: 16px;
-    }
-    .card h2 {
-      font-size: 15px;
-      margin: 0 0 6px;
-      color: var(--ink);
-    }
-    .card p {
-      font-size: 13.5px;
-      color: var(--slate);
-      margin: 0;
-    }
-    .links {
-      margin-top: 24px;
-      padding-top: 18px;
-      border-top: 1px solid var(--line);
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      align-items: center;
-      justify-content: space-between;
-    }
-    .link-group { display: flex; flex-wrap: wrap; gap: 10px; }
-    a.btn {
-      display: inline-block;
-      padding: 10px 16px;
-      border-radius: 999px;
-      text-decoration: none;
-      font-weight: 600;
-      font-size: 13.5px;
-      background: var(--white);
-      color: var(--ink);
-      border: 1px solid var(--line);
-    }
-    a.btn:hover { border-color: var(--teal); color: var(--teal); }
-    .foot {
-      font-size: 12.5px;
-      color: var(--slate);
-    }
-  </style>
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800;900&family=Noto+Sans+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <main class="hero">
-      <div class="badge">ANDROID · EARLY ACCESS</div>
-      <h1>RaidZone</h1>
-      <p class="hi">कबड्डी टूर्नामेंट ढूँढना, अब बेहद आसान।</p>
-      <p class="lead">
-        Discover National-style Kabaddi tournaments across India. Browse clean posters, event-wise weight categories, prizes, entry deadlines, directions, and call organizers directly — no sign-up needed for viewers.
-      </p>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./">
+        <img class="brand-logo" src="./logo.png" alt="RaidZone logo" width="36" height="36" />
+        <span class="brand-wordmark">Raid<span>Zone</span></span>
+      </a>
+      <nav class="nav-right" aria-label="Primary">
+        <a class="nav-link hide-xs" href="./privacy.html" data-i18n="navPrivacy">Privacy</a>
+        <a class="nav-link hide-xs" href="./delete-account.html" data-i18n="navDelete">Account Deletion</a>
+        <div class="lang-toggle" role="group" aria-label="Language switch">
+          <button type="button" class="lang-btn active" data-lang="en">EN</button>
+          <button type="button" class="lang-btn" data-lang="hi">हिंदी</button>
+        </div>
+      </nav>
+    </div>
+  </header>
 
-      <div class="cta-row">
-        <span class="pill-status">Coming Soon on Google Play</span>
-        <a class="btn" href="./privacy.html">Privacy Policy</a>
-        <a class="btn" href="./delete-account.html">Account Deletion</a>
+  <main>
+    <!-- Shown automatically when someone opens a shared ?t=<uuid> link -->
+    <div class="container">
+      <div id="inviteBanner" class="invite-banner" role="region" aria-live="polite">
+        <div class="invite-card">
+          <div class="invite-text">
+            <span class="invite-kicker" data-i18n="inviteKicker">SHARED TOURNAMENT</span>
+            <span class="invite-title" data-i18n="inviteTitle">Someone shared a Kabaddi tournament with you on RaidZone.</span>
+            <span id="inviteId" class="invite-id"></span>
+          </div>
+          <div class="invite-actions">
+            <a id="openAppBtn" class="btn btn-gold btn-sm" href="#" data-i18n="inviteOpen">Open in RaidZone App</a>
+          </div>
+        </div>
       </div>
-      <p class="note">Organizers can submit tournament posters right inside the app once access opens publicly.</p>
-    </main>
+    </div>
 
-    <section class="grid" aria-label="Key features">
-      <div class="card">
-        <h2>Prizes &amp; Entry Fees</h2>
-        <p>See every weight category, 1st prize, entry fee, and registration deadline right on the card.</p>
-      </div>
-      <div class="card">
-        <h2>Direct Call &amp; Maps</h2>
-        <p>One tap to call, message on WhatsApp, or open Google Maps directions to the ground.</p>
-      </div>
-      <div class="card">
-        <h2>English &amp; हिंदी</h2>
-        <p>Switch languages anytime — including rules translated into clean Hindi.</p>
-      </div>
-      <div class="card">
-        <h2>Built for Real Players</h2>
-        <p>No login required to browse, save tournaments offline, and share posters straight to WhatsApp.</p>
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <div class="eyebrow">
+            <span class="eyebrow-line" aria-hidden="true"></span>
+            <span data-i18n="eyebrow">ALL INDIA · NATIONAL STYLE KABADDI</span>
+          </div>
+          <h1 data-i18n-html="heroTitle">Kabaddi tournaments,<br />without the <span class="accent">WhatsApp chaos.</span></h1>
+          <p class="hero-lead" data-i18n="heroLead">
+            One clean place for posters, every weight category, 1st prize, entry fees, deadlines, rules, and Google Maps directions — built for players and coaches across India.
+          </p>
+          <div class="hero-cta">
+            <span class="btn btn-primary" data-i18n="ctaPlay">Coming Soon on Google Play</span>
+            <a class="btn btn-ghost" href="#how" data-i18n="ctaHow">See how it works</a>
+          </div>
+          <p class="hero-note" data-i18n="heroNote">No sign-up needed to browse · English &amp; हिंदी · Android early access</p>
+
+          <div class="hero-meta">
+            <div class="meta-item">
+              <strong data-i18n="meta1Title">₹0 to browse</strong>
+              <span data-i18n="meta1Sub">No viewer login</span>
+            </div>
+            <div class="meta-item">
+              <strong data-i18n="meta2Title">1-tap call &amp; maps</strong>
+              <span data-i18n="meta2Sub">Straight to organizer</span>
+            </div>
+            <div class="meta-item">
+              <strong data-i18n="meta3Title">Saved offline</strong>
+              <span data-i18n="meta3Sub">Works at village grounds</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Authentic in-HTML RaidZone 4:3 card preview (0 KB image bloat) -->
+        <div class="phone-stage" aria-hidden="true">
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="mock-status">
+                <span>9:41</span>
+                <span>5G · 92%</span>
+              </div>
+              <div class="mock-appbar">
+                <div class="mock-brand">
+                  <img src="./logo.png" alt="" width="24" height="24" />
+                  <span>RaidZone</span>
+                </div>
+                <span class="mock-state-pill">HARYANA</span>
+              </div>
+
+              <div class="mock-card">
+                <div class="mock-poster">
+                  <svg class="court-lines" viewBox="0 0 400 300" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="24" y="24" width="352" height="252" stroke="#FFFFFF" stroke-width="2" />
+                    <line x1="200" y1="24" x2="200" y2="276" stroke="#FFFFFF" stroke-width="2" />
+                    <line x1="128" y1="24" x2="128" y2="276" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="6 5" />
+                    <line x1="272" y1="24" x2="272" y2="276" stroke="#FFFFFF" stroke-width="1.5" stroke-dasharray="6 5" />
+                    <circle cx="200" cy="150" r="34" stroke="#F6C445" stroke-width="2" />
+                  </svg>
+                  <span class="mock-live">LIVE NOW</span>
+                  <div class="mock-poster-kicker">NATIONAL STYLE · SAMPLE CARD</div>
+                  <div class="mock-poster-title">OPEN KABADDI<br />CHAMPIONSHIP</div>
+                  <div class="mock-poster-sub">Clean 4:3 Poster · Zero Grey Bars</div>
+                </div>
+                <div class="mock-body">
+                  <div class="mock-date-row">
+                    <span class="mock-date">12 January 2027</span>
+                    <span class="mock-countdown">TOMORROW</span>
+                  </div>
+                  <div class="mock-title">Rohtak District Kabaddi Cup</div>
+                  <div class="mock-loc">Indoor Stadium, Rohtak, Haryana</div>
+                  <div class="mock-deadline">Entry closes in 3 days</div>
+                  <div class="mock-tiles">
+                    <div class="mock-tile">
+                      <span class="mock-tile-cat">UNDER 55 KG</span>
+                      <span class="mock-chip-gold">1ST ₹11,000</span>
+                      <span class="mock-chip-green">Entry ₹300</span>
+                    </div>
+                    <div class="mock-tile">
+                      <span class="mock-tile-cat">OPEN WEIGHT</span>
+                      <span class="mock-chip-gold">1ST ₹51,000</span>
+                      <span class="mock-chip-green">Free entry</span>
+                    </div>
+                  </div>
+                  <div class="mock-actions">
+                    <div class="mock-org">
+                      <span class="mock-avatar">R</span>
+                      <span class="mock-org-name">District Sports Club</span>
+                    </div>
+                    <span class="mock-call">Call</span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="mock-dock">
+                <span class="active">Home</span>
+                <span>Post</span>
+                <span>Account</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <footer class="links">
-      <span class="foot">© 2026 RaidZone · India</span>
-      <div class="link-group">
-        <a class="btn" href="./privacy.html">Privacy Policy</a>
-        <a class="btn" href="./delete-account.html">Account Deletion</a>
+    <div class="court-divider" aria-hidden="true">
+      <div class="court-divider-inner"></div>
+    </div>
+
+    <section class="section" id="how">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker" data-i18n="howKicker">HOW IT WORKS</div>
+            <h2 data-i18n="howTitle">Built for real match days.</h2>
+          </div>
+          <p class="section-sub" data-i18n="howSub">No digging through 200 forwarded photos to find one entry fee or phone number.</p>
+        </div>
+
+        <div class="steps-grid">
+          <article class="step-card">
+            <div class="step-num">01</div>
+            <h3 data-i18n="s1Title">Pick your state</h3>
+            <p data-i18n="s1Body">Filter live and upcoming tournaments across Haryana, Punjab, Rajasthan, Uttar Pradesh, Maharashtra, and All India.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">02</div>
+            <h3 data-i18n="s2Title">Read real details fast</h3>
+            <p data-i18n="s2Body">See every weight category, 1st prize, entry fee, registration deadline, and tournament rules cleanly in English or Hindi.</p>
+          </article>
+          <article class="step-card">
+            <div class="step-num">03</div>
+            <h3 data-i18n="s3Title">Call, map, or share</h3>
+            <p data-i18n="s3Body">Dial the organizer, send a ready-made WhatsApp inquiry, open Google Maps directions, or forward the poster with full prizes.</p>
+          </article>
+        </div>
       </div>
-    </footer>
-  </div>
+    </section>
+
+    <section class="section" style="padding-top: 8px;">
+      <div class="container">
+        <div class="bento">
+          <article class="bento-card bento-7">
+            <span class="bento-tag gold" data-i18n="b1Tag">EVERY CATEGORY VISIBLE</span>
+            <h3 data-i18n="b1Title">Prizes, entry fees &amp; deadlines right on the card.</h3>
+            <p data-i18n="b1Body">Instead of zooming into blurry posters, every card highlights each category, its 1st prize in gold, green entry fee badges, and when registration closes — all readable outdoors in sunlight.</p>
+            <div class="chip-row">
+              <span class="chip gold">1ST ₹51,000</span>
+              <span class="chip green">Entry ₹300</span>
+              <span class="chip green">Free entry</span>
+              <span class="chip">Under 55 kg</span>
+              <span class="chip">Best Raider</span>
+            </div>
+          </article>
+
+          <article class="bento-card bento-5">
+            <span class="bento-tag" data-i18n="b2Tag">ENGLISH &amp; हिंदी</span>
+            <h3 data-i18n="b2Title">Switch languages in one tap.</h3>
+            <p data-i18n="b2Body">Titles, dates, categories, WhatsApp share messages, and full tournament rules switch smoothly between English and clean Hindi.</p>
+          </article>
+
+          <article class="bento-card bento-6">
+            <span class="bento-tag" data-i18n="b3Tag">LOW-SIGNAL READY</span>
+            <h3 data-i18n="b3Title">Saves offline on your device.</h3>
+            <p data-i18n="b3Body">Bookmark upcoming tournaments and keep cached listings handy even when mobile signal drops near rural stadiums.</p>
+          </article>
+
+          <article class="bento-card bento-6">
+            <span class="bento-tag gold" data-i18n="b4Tag">DIRECT &amp; TRANSPARENT</span>
+            <h3 data-i18n="b4Title">Always check directly before paying.</h3>
+            <p data-i18n="b4Body">Every listing connects teams straight to organizers with a reminder to verify details before paying any entry fee, plus one-tap reporting if anything looks off.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" style="padding-top: 8px;">
+      <div class="container">
+        <div class="organizer-band">
+          <div>
+            <div class="section-kicker" data-i18n="orgKicker">FOR ORGANIZERS &amp; ACADEMIES</div>
+            <h2 data-i18n="orgTitle">Upload your poster. Let teams find you.</h2>
+            <p data-i18n="orgBody">No complex forms to fight with. Sign in once with Google, upload your tournament poster, and track review status inside your Account tab. Listing is free.</p>
+          </div>
+          <ul class="org-points">
+            <li><span class="org-dot" aria-hidden="true"></span><span data-i18n="orgP1">Poster-only upload — our team formats categories, prizes &amp; rules cleanly.</span></li>
+            <li><span class="org-dot" aria-hidden="true"></span><span data-i18n="orgP2">Live status tracking across Pending, Approved &amp; Rejected tabs.</span></li>
+            <li><span class="org-dot" aria-hidden="true"></span><span data-i18n="orgP3">Finished tournaments auto-hide right after match day and clean up in 2 days.</span></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./logo.png" alt="RaidZone" width="28" height="28" />
+        <span>RaidZone</span>
+      </div>
+      <div class="footer-links">
+        <a href="./privacy.html" data-i18n="navPrivacy">Privacy Policy</a>
+        <a href="./delete-account.html" data-i18n="navDelete">Account Deletion</a>
+        <a href="mailto:raidzonekabaddi@gmail.com">raidzonekabaddi@gmail.com</a>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 RaidZone · India</span>
+        <span data-i18n="footerTag">Made for National-style Kabaddi.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const UUID_RE = /^[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}$/i;
+      const params = new URLSearchParams(window.location.search);
+      const tId = (params.get("t") || "").trim();
+      if (UUID_RE.test(tId)) {
+        const banner = document.getElementById("inviteBanner");
+        const idEl = document.getElementById("inviteId");
+        const openBtn = document.getElementById("openAppBtn");
+        idEl.textContent = "Tournament ID: " + tId.toLowerCase();
+        openBtn.href = "raidzone://t/" + encodeURIComponent(tId.toLowerCase());
+        banner.classList.add("visible");
+      }
+
+      const COPY = {
+        en: {
+          navPrivacy: "Privacy",
+          navDelete: "Account Deletion",
+          inviteKicker: "SHARED TOURNAMENT",
+          inviteTitle: "Someone shared a Kabaddi tournament with you on RaidZone.",
+          inviteOpen: "Open in RaidZone App",
+          eyebrow: "ALL INDIA · NATIONAL STYLE KABADDI",
+          heroTitle: 'Kabaddi tournaments,<br />without the <span class="accent">WhatsApp chaos.</span>',
+          heroLead: "One clean place for posters, every weight category, 1st prize, entry fees, deadlines, rules, and Google Maps directions — built for players and coaches across India.",
+          ctaPlay: "Coming Soon on Google Play",
+          ctaHow: "See how it works",
+          heroNote: "No sign-up needed to browse · English & हिंदी · Android early access",
+          meta1Title: "₹0 to browse",
+          meta1Sub: "No viewer login",
+          meta2Title: "1-tap call & maps",
+          meta2Sub: "Straight to organizer",
+          meta3Title: "Saved offline",
+          meta3Sub: "Works at village grounds",
+          howKicker: "HOW IT WORKS",
+          howTitle: "Built for real match days.",
+          howSub: "No digging through 200 forwarded photos to find one entry fee or phone number.",
+          s1Title: "Pick your state",
+          s1Body: "Filter live and upcoming tournaments across Haryana, Punjab, Rajasthan, Uttar Pradesh, Maharashtra, and All India.",
+          s2Title: "Read real details fast",
+          s2Body: "See every weight category, 1st prize, entry fee, registration deadline, and tournament rules cleanly in English or Hindi.",
+          s3Title: "Call, map, or share",
+          s3Body: "Dial the organizer, send a ready-made WhatsApp inquiry, open Google Maps directions, or forward the poster with full prizes.",
+          b1Tag: "EVERY CATEGORY VISIBLE",
+          b1Title: "Prizes, entry fees & deadlines right on the card.",
+          b1Body: "Instead of zooming into blurry posters, every card highlights each category, its 1st prize in gold, green entry fee badges, and when registration closes — all readable outdoors in sunlight.",
+          b2Tag: "ENGLISH & हिंदी",
+          b2Title: "Switch languages in one tap.",
+          b2Body: "Titles, dates, categories, WhatsApp share messages, and full tournament rules switch smoothly between English and clean Hindi.",
+          b3Tag: "LOW-SIGNAL READY",
+          b3Title: "Saves offline on your device.",
+          b3Body: "Bookmark upcoming tournaments and keep cached listings handy even when mobile signal drops near rural stadiums.",
+          b4Tag: "DIRECT & TRANSPARENT",
+          b4Title: "Always check directly before paying.",
+          b4Body: "Every listing connects teams straight to organizers with a reminder to verify details before paying any entry fee, plus one-tap reporting if anything looks off.",
+          orgKicker: "FOR ORGANIZERS & ACADEMIES",
+          orgTitle: "Upload your poster. Let teams find you.",
+          orgBody: "No complex forms to fight with. Sign in once with Google, upload your tournament poster, and track review status inside your Account tab. Listing is free.",
+          orgP1: "Poster-only upload — our team formats categories, prizes & rules cleanly.",
+          orgP2: "Live status tracking across Pending, Approved & Rejected tabs.",
+          orgP3: "Finished tournaments auto-hide right after match day and clean up in 2 days.",
+          footerTag: "Made for National-style Kabaddi."
+        },
+        hi: {
+          navPrivacy: "गोपनीयता",
+          navDelete: "खाता हटाएँ",
+          inviteKicker: "साझा किया गया टूर्नामेंट",
+          inviteTitle: "किसी ने RaidZone पर आपके साथ एक कबड्डी टूर्नामेंट साझा किया है।",
+          inviteOpen: "RaidZone ऐप में खोलें",
+          eyebrow: "संपूर्ण भारत · नेशनल स्टाइल कबड्डी",
+          heroTitle: 'कबड्डी टूर्नामेंट ढूँढना,<br /><span class="accent">अब हुआ बेहद आसान।</span>',
+          heroLead: "पोस्टर, हर वज़न वर्ग, प्रथम इनाम, एंट्री फ़ीस, आख़िरी तारीख, नियम और Google Maps रास्ता — सब कुछ एक ही साफ़ जगह पर।",
+          ctaPlay: "जल्द आ रहा है Google Play पर",
+          ctaHow: "कैसे काम करता है",
+          heroNote: "देखने के लिए लॉगिन नहीं · English & हिंदी · Android अर्ली एक्सेस",
+          meta1Title: "₹0 देखने के लिए",
+          meta1Sub: "बिना लॉगिन के देखें",
+          meta2Title: "1-टैप कॉल व रास्ता",
+          meta2Sub: "सीधे आयोजक से बात",
+          meta3Title: "ऑफ़लाइन सहेजें",
+          meta3Sub: "गाँव के ग्राउंड में भी चले",
+          howKicker: "कैसे काम करता है",
+          howTitle: "असली मैच के दिन के लिए बना।",
+          howSub: "अब एक फ़ीस या फ़ोन नंबर खोजने के लिए 200 फ़ोटो नहीं छाननी पड़ेंगी।",
+          s1Title: "अपना राज्य चुनें",
+          s1Body: "हरियाणा, पंजाब, राजस्थान, उत्तर प्रदेश, महाराष्ट्र और संपूर्ण भारत के लाइव व आगामी टूर्नामेंट देखें।",
+          s2Title: "ज़रूरी जानकारी तुरंत पढ़ें",
+          s2Body: "हर वज़न वर्ग, प्रथम इनाम, एंट्री फ़ीस, रजिस्ट्रेशन आख़िरी तारीख और नियम साफ़ हिंदी या इंग्लिश में देखें।",
+          s3Title: "कॉल, मैप या शेयर करें",
+          s3Body: "सीधे कॉल करें, तैयार व्हाट्सएप संदेश भेजें, Google Maps रास्ता खोलें या पूरे इनाम के साथ पोस्टर आगे भेजें।",
+          b1Tag: "हर कैटेगरी सामने",
+          b1Title: "इनाम, एंट्री फ़ीस और तारीख सीधे कार्ड पर।",
+          b1Body: "धुंधले पोस्टर ज़ूम करने की ज़रूरत नहीं — हर वर्ग, प्रथम इनाम, हरी एंट्री फ़ीस बैज और आख़िरी तारीख धूप में भी साफ़ दिखते हैं।",
+          b2Tag: "ENGLISH & हिंदी",
+          b2Title: "एक टैप में भाषा बदलें।",
+          b2Body: "नाम, तारीख, वर्ग, व्हाट्सएप शेयर संदेश और पूरे नियम तुरंत English या साफ़ हिंदी में बदल जाते हैं।",
+          b3Tag: "कम नेटवर्क के लिए तैयार",
+          b3Title: "फ़ोन में ऑफ़लाइन सुरक्षित।",
+          b3Body: "टूर्नामेंट बुकमार्क करें और गाँव के ग्राउंड में नेटवर्क कम होने पर भी सेव की गई सूची देखें।",
+          b4Tag: "सीधा और पारदर्शी",
+          b4Title: "भुगतान से पहले हमेशा जाँचें।",
+          b4Body: "हर पोस्टर आपको सीधे आयोजक से जोड़ता है, एंट्री फ़ीस देने से पहले पुष्टि करने की सलाह और एक टैप रिपोर्ट सुविधा के साथ।",
+          orgKicker: "आयोजकों और अकादमियों के लिए",
+          orgTitle: "पोस्टर अपलोड करें। टीमें खुद पहुँचेंगी।",
+          orgBody: "कोई लंबा फॉर्म नहीं। Google से एक बार लॉगिन करें, बस पोस्टर डालें और खाता टैब में स्टेटस देखें। लिस्टिंग बिल्कुल मुफ़्त है।",
+          orgP1: "सिर्फ़ पोस्टर अपलोड करें — हमारी टीम इनाम, वर्ग और नियम साफ़ लिखती है।",
+          orgP2: "लंबित, स्वीकृत और अस्वीकृत टैब में लाइव स्थिति देखें।",
+          orgP3: "ख़त्म हुए टूर्नामेंट मैच के बाद अपने आप हट जाते हैं और 2 दिन में साफ़ हो जाते हैं।",
+          footerTag: "नेशनल-स्टाइल कबड्डी के लिए बनाया गया।"
+        }
+      };
+
+      function applyLang(lang) {
+        const dict = COPY[lang] || COPY.en;
+        document.documentElement.lang = lang;
+        document.querySelectorAll("[data-i18n]").forEach(function (el) {
+          const k = el.getAttribute("data-i18n");
+          if (dict[k]) el.textContent = dict[k];
+        });
+        document.querySelectorAll("[data-i18n-html]").forEach(function (el) {
+          const k = el.getAttribute("data-i18n-html");
+          if (dict[k]) el.innerHTML = dict[k];
+        });
+        document.querySelectorAll(".lang-btn").forEach(function (btn) {
+          btn.classList.toggle("active", btn.getAttribute("data-lang") === lang);
+        });
+        try { localStorage.setItem("rz_lang", lang); } catch (_) {}
+      }
+
+      document.querySelectorAll(".lang-btn").forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          applyLang(btn.getAttribute("data-lang"));
+        });
+      });
+
+      try {
+        const saved = localStorage.getItem("rz_lang");
+        if (saved === "hi" || saved === "en") applyLang(saved);
+      } catch (_) {}
+    })();
+  </script>
 </body>
 </html>

@@ -4,32 +4,125 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Delete Account — RaidZone</title>
-  <style>
-    body { font-family: system-ui, -apple-system, sans-serif; background: #F3F5F6; color: #10222B; margin: 0; padding: 24px; line-height: 1.6; }
-    .wrap { max-width: 720px; margin: 0 auto; }
-    p, li { color: #52646E; }
-    .box { background: #E6EBED; border: 1px solid #D5DCE0; border-radius: 10px; padding: 16px; margin-top: 16px; }
-  </style>
+  <meta name="description" content="How to permanently delete your RaidZone organizer account and all uploaded tournament posters." />
+  <link rel="icon" type="image/png" href="./logo.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Figtree:wght@500;600;700;800;900&family=Noto+Sans+Devanagari:wght@500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="./styles.css" />
 </head>
 <body>
-  <div class="wrap">
-    <h1>Delete Your RaidZone Account</h1>
-    <p>Organizers can permanently delete their RaidZone account and associated data immediately from inside the app:</p>
-    <div class="box">
-      <ol>
-        <li>Open <strong>RaidZone</strong> on your Android phone.</li>
-        <li>Go to <strong>Account → Settings (gear icon at top-right)</strong>.</li>
-        <li>Tap <strong>Delete account</strong> and confirm.</li>
-      </ol>
+  <header class="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="./">
+        <img class="brand-logo" src="./logo.png" alt="RaidZone logo" width="36" height="36" />
+        <span class="brand-wordmark">Raid<span>Zone</span></span>
+      </a>
+      <nav class="nav-right" aria-label="Primary">
+        <a class="nav-link" href="./privacy.html">Privacy</a>
+        <a class="nav-link active" href="./delete-account.html">Account Deletion</a>
+      </nav>
     </div>
-    <h2>Cannot access the app?</h2>
-    <p>If you uninstalled RaidZone and cannot log back in, email your registered Google email address and Organizer phone number to <a href="mailto:raidzonekabaddi@gmail.com">raidzonekabaddi@gmail.com</a> with the subject <strong>"Delete RaidZone Account"</strong>. Requests are processed within 7 days.</p>
-    <h2>What gets deleted</h2>
-    <ul>
-      <li>Your authentication account, Organizer name, phone number, and FCM notification tokens.</li>
-      <li>All pending, rejected, and approved tournament posters and listings you uploaded.</li>
-      <li><em>Retention exception:</em> If an account was blocked for policy abuse, an irreversible cryptographic hash (HMAC-SHA256) of the identifier/phone number is retained solely to prevent ban evasion.</li>
-    </ul>
-  </div>
+  </header>
+
+  <main>
+    <div class="doc-container">
+      <div class="doc-hero">
+        <a class="back-link" href="./">← Back to RaidZone</a>
+        <h1>Delete Your Account</h1>
+        <div class="doc-meta">Instant in-app deletion · Email fallback processed within 7 days</div>
+
+        <div class="summary-strip" aria-label="Deletion quick facts">
+          <div class="summary-box">
+            <div class="label">In-App Removal</div>
+            <div class="val">Immediate &amp; permanent</div>
+          </div>
+          <div class="summary-box">
+            <div class="label">Viewers</div>
+            <div class="val">Just uninstall the app</div>
+          </div>
+          <div class="summary-box">
+            <div class="label">Email Request</div>
+            <div class="val">Within 7 days</div>
+          </div>
+        </div>
+      </div>
+
+      <article class="doc-paper">
+        <section class="doc-section">
+          <h2><span class="doc-num">01</span> Delete Directly Inside RaidZone</h2>
+          <p>Organizers can permanently delete their account and every uploaded tournament poster in 3 quick taps:</p>
+          <ol class="delete-steps">
+            <li><span class="s-idx">1</span><span>Open <strong>RaidZone</strong> on your Android phone.</span></li>
+            <li><span class="s-idx">2</span><span>Tap <strong>Account</strong>, then tap the <strong>Settings</strong> gear icon at the top-right.</span></li>
+            <li><span class="s-idx">3</span><span>Scroll to your account card, tap <strong>Delete account</strong>, and confirm.</span></li>
+          </ol>
+          <div class="callout-warn">
+            <strong>Heads up:</strong> Account deletion is permanent and cannot be undone. All your pending and live tournament posters will be removed right away.
+          </div>
+        </section>
+
+        <section class="doc-section">
+          <h2><span class="doc-num">02</span> Can't Access the App?</h2>
+          <p>If you already uninstalled RaidZone or lost access to the device, email us from your registered Google email address (include your Organizer phone number) with the subject <strong>"Delete RaidZone Account"</strong>.</p>
+          <div class="email-box">
+            <span class="email-val">raidzonekabaddi@gmail.com</span>
+            <div style="display:flex; gap:8px; flex-wrap:wrap;">
+              <button type="button" class="btn btn-ghost btn-sm" id="copyEmailBtn" data-email="raidzonekabaddi@gmail.com">Copy email</button>
+              <a class="btn btn-primary btn-sm" href="mailto:raidzonekabaddi@gmail.com?subject=Delete%20RaidZone%20Account">Send email</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="doc-section">
+          <h2><span class="doc-num">03</span> What Gets Deleted</h2>
+          <ul>
+            <li>Your authentication account, Google profile link, Organizer name, phone number, and notification tokens.</li>
+            <li>Every pending, rejected, taken-down, and approved tournament listing and uploaded poster image.</li>
+            <li>If you only browse as a viewer, no personal account exists on our servers — clearing app storage or uninstalling removes your local bookmarks.</li>
+          </ul>
+          <p style="margin-top: 12px;"><em>Abuse-prevention exception:</em> If an account was previously suspended or blocked for policy violations or scams, an irreversible cryptographic hash (HMAC-SHA256) of the identifier and phone number is retained solely to prevent ban evasion.</p>
+        </section>
+      </article>
+    </div>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="./logo.png" alt="RaidZone" width="28" height="28" />
+        <span>RaidZone</span>
+      </div>
+      <div class="footer-links">
+        <a href="./">Home</a>
+        <a href="./privacy.html">Privacy Policy</a>
+        <a href="./delete-account.html">Account Deletion</a>
+        <a href="mailto:raidzonekabaddi@gmail.com">raidzonekabaddi@gmail.com</a>
+      </div>
+      <div class="footer-copy">
+        <span>© 2026 RaidZone · India</span>
+        <span>Made for National-style Kabaddi.</span>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const btn = document.getElementById("copyEmailBtn");
+      if (!btn) return;
+      btn.addEventListener("click", function () {
+        const email = btn.getAttribute("data-email");
+        const done = function () {
+          btn.textContent = "Copied!";
+          setTimeout(function () { btn.textContent = "Copy email"; }, 1800);
+        };
+        if (navigator.clipboard && navigator.clipboard.writeText) {
+          navigator.clipboard.writeText(email).then(done).catch(done);
+        } else {
+          done();
+        }
+      });
+    })();
+  </script>
 </body>
 </html>
