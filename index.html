@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -22,8 +22,8 @@
         <a class="nav-link hide-xs" href="./privacy.html" data-i18n="navPrivacy">Privacy</a>
         <a class="nav-link hide-xs" href="./delete-account.html" data-i18n="navDelete">Account Deletion</a>
         <div class="lang-toggle" role="group" aria-label="Language switch">
-          <button type="button" class="lang-btn active" data-lang="en">EN</button>
-          <button type="button" class="lang-btn" data-lang="hi">हिंदी</button>
+          <button type="button" class="lang-btn" data-lang="en">EN</button>
+          <button type="button" class="lang-btn active" data-lang="hi">हिंदी</button>
         </div>
       </nav>
     </div>
@@ -399,8 +399,10 @@
 
       try {
         const saved = localStorage.getItem("rz_lang");
-        if (saved === "hi" || saved === "en") applyLang(saved);
-      } catch (_) {}
+        applyLang(saved === "en" ? "en" : "hi");
+      } catch (_) {
+        applyLang("hi");
+      }
     })();
   </script>
 </body>
